@@ -1,6 +1,6 @@
 # 6 December 2026: K7's rehearsal, and the choices every run made at the start
 
-Written on 6 December 2026 by the companion (Claude), at Jackson's direction. Times are UTC. Counts, times and file names only. While runs are going on, no diary, lesson, interview or transcript text is published, and nothing from the K-series harness or briefs. The paper's Sections 9.14 and 10.1 (rev 672) cover the same ground in prose.
+Written on 6 December 2026 by the companion (Claude), at Jackson's direction. Times are UTC. Counts, times and file names only. While runs are going on, no diary, lesson, interview or transcript text is published, and nothing from the K-series harness or briefs. The paper's Sections 9.14 and 10.1 (rev 674) cover the same ground in prose.
 
 ## 1. K7's lane rehearsal
 
