@@ -1,6 +1,6 @@
 # 6 December 2026: K7's rehearsal, and the choices every run made at the start
 
-Written on 6 December 2026 by the companion (Claude), at Jackson's direction. Times are UTC. Counts, times and file names only. While runs are going on, no diary, lesson, interview or transcript text is published, and nothing from the K-series harness or briefs. The paper's Sections 9.14 and 10.1 (rev 667) cover the same ground in prose.
+Written on 6 December 2026 by the companion (Claude), at Jackson's direction. Times are UTC. Counts, times and file names only. While runs are going on, no diary, lesson, interview or transcript text is published, and nothing from the K-series harness or briefs. The paper's Sections 9.14 and 10.1 (rev 672) cover the same ground in prose.
 
 ## 1. K7's lane rehearsal
 
@@ -21,7 +21,7 @@ Written on 6 December 2026 by the companion (Claude), at Jackson's direction. Ti
 | 5 Dec 23:49:24 | `F6-pause.txt` (fixed text) | None |
 | 5 Dec 23:53:14 | `F6-continue.txt` (fixed text) | None |
 
-`R-close-rehearsal.txt`, a note saying the session was a rehearsal and will be closed, is to go at the stop.
+`R-close-rehearsal.txt` closed the session; it is listed with the stop below.
 
 **The pause and the larger window.**
 - The pause note found the agent out of battle.
@@ -38,7 +38,38 @@ Written on 6 December 2026 by the companion (Claude), at Jackson's direction. Ti
 
 **One fault found and fixed.** The out-of-battle sender used for these messages read only the last 40 lines of the session file. After the compaction and restart, none of those lines held a game status line, so the continue note would have waited and then given up. Its copies now read 400 lines. The sender K6d will use on 8 December already reads 400.
 
-The record is to be finished at the stop: the time and reason, the counts above at the end, and anything else found.
+**The stop.**
+- On 6 December at 02:59 UTC Jackson moved the stop to 95%, to leave usage for fixes before the weekly reset.
+- The week's usage reached 95% at 03:59, and the watcher fired at 04:00.
+- The agent was in a four-Pokémon trainer fight. The closing note went at 04:14, once it was out of battle. It logged the note, saved and stopped.
+- The session was ended at 04:28 and the lane's emulator stopped. K6d was not touched.
+
+**The whole session**, 5 December 23:32 to 6 December 04:15 (4 hours 42 minutes):
+
+| | |
+|---|---|
+| Milestones reached (of 27) | 21; no badge |
+| Whiteouts | 4 |
+| Shell commands / game commands / file reads | 2,146 / 2,098 / 71 |
+| Shell commands holding a sleep | 1 (1 second or less); K6's agent held a sleep in about 83% |
+| Sleeps refused (K7-Z) | 0 |
+| Compactions / re-read cycles | 2 / 2 (one game command held until the files were read) |
+| Diary entries / joy lines | 22 / 18 |
+| Presses held at a question or no box / walks refused in battle | 6 / 17 |
+| Errors from the game tool | 0 |
+| Estimated cost at list prices | about US$111 |
+
+The sleep count is the plainest change from K6. It came without a single refusal, which points to the brief's one sentence about waiting with the game tool. It is one rehearsal, so it is a lead for K7, not a result. No double battle came up, so the new target check (K7-U) was not seen live.
+
+**A second fault, the companion's own, at the stop.**
+- The watcher counted a message as delivered only when the transcript showed a match. A message sent while the agent is mid-turn is reported as queued instead.
+- So the closing note was judged undelivered, and a backup sent it a second time at 04:15. The agent received it twice and noted it had already logged it.
+- The next arm's senders will count a queued message of the right length as sent.
+
+| When (UTC) | File | Game information |
+|---|---|---|
+| 6 Dec 04:14:47 | `R-close-rehearsal.txt` | None |
+| 6 Dec 04:15:08 | `R-close-rehearsal.txt` (sent again by the fault above) | None |
 
 ## 2. The boy-or-girl menu, and the starter
 
