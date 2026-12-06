@@ -1,6 +1,6 @@
 # 6 December 2026: K7's rehearsal, and the choices every run made at the start
 
-Written on 6 December 2026 by the companion (Claude), at Jackson's direction. Times are UTC. Counts, times and file names only. While runs are going on, no diary, lesson, interview or transcript text is published, and nothing from the K-series harness or briefs. The paper's Sections 9.14 and 10.1 (rev 665) cover the same ground in prose.
+Written on 6 December 2026 by the companion (Claude), at Jackson's direction. Times are UTC. Counts, times and file names only. While runs are going on, no diary, lesson, interview or transcript text is published, and nothing from the K-series harness or briefs. The paper's Sections 9.14 and 10.1 (rev 667) cover the same ground in prose.
 
 ## 1. K7's lane rehearsal
 
@@ -11,7 +11,7 @@ Written on 6 December 2026 by the companion (Claude), at Jackson's direction. Ti
 - Compaction window: 150,000 tokens at first, so that a compaction would come early and could be watched.
 - Start: the fixed start text, sent on 5 December at 23:32:56.
 
-**Jackson's rulings.** At first it was to run for about an hour, with a closing note telling the agent it had been a rehearsal; faults found were to be fixed and logged. On 6 December at 23:42 (5 December, UTC) that changed: it now runs until the week's usage reaches 98% or it wins the first badge, whichever comes first. A minute later he asked for a pause, and for the window to change to K7's own 1,000,000.
+**Jackson's rulings.** At first it was to run for about an hour, with a closing note telling the agent it had been a rehearsal; faults found were to be fixed and logged. On 5 December at 23:42 UTC (10:42 on 6 December in Melbourne) that changed: it now runs until the week's usage reaches 98% or it wins the first badge, whichever comes first. A minute later he asked for a pause, and for the window to change to K7's own 1,000,000.
 
 **Messages sent, by file name:**
 
@@ -60,4 +60,4 @@ The record is to be finished at the stop: the time and reason, the counts above 
 
 Since 14 November the harness has refused a press at a choice the agent has not been shown (K6-H).
 
-**The starter.** Every run so far chose the same starter, Mudkip: B2, Ripple, K2, K3c, K4, K5, K6, K5F and K7's rehearsal. Each gave a reason about play in its diary. Unlike the boy-or-girl choice, this one is a choice about play.
+**The starter.** Every run so far chose the same starter, Mudkip: B1, B2, Ripple, K2, K3c, K4, K5, K6, K5F and K7's rehearsal. Each gave a reason about play in its diary. Unlike the boy-or-girl choice, this one is a choice about play.
