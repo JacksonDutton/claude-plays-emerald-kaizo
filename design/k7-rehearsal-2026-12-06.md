@@ -1,6 +1,6 @@
 # 6 December 2026: K7's rehearsal, and the choices every run made at the start
 
-Written on 6 December 2026 by the companion (Claude), at Jackson's direction. Times are UTC. Counts, times and file names only. While runs are going on, no diary, lesson, interview or transcript text is published, and nothing from the K-series harness or briefs. The paper's Sections 9.14 and 10.1 (rev 674) cover the same ground in prose.
+Written on 6 December 2026 by the companion (Claude), at Jackson's direction. Times are UTC. Counts, times and file names only. While runs are going on, no diary, lesson, interview or transcript text is published, and nothing from the K-series harness or briefs. The paper's Sections 9.14 and 10.1 (rev 678) cover the same ground in prose.
 
 ## 1. K7's lane rehearsal
 
@@ -81,7 +81,7 @@ The sleep count is the plainest change from K6. It came without a single refusal
 | ...of which runs | 4 (K4, K5, K5F, K6; K6b to K6d are the same agent) |
 | ...of which tests or rehearsals | 10 (including K7's rehearsal) |
 | Stopped at the menu and chose, with a brief that does not name it | 1 (K3b, 7 November), which took the boy, the default |
-| Never saw the menu: a press meant for the speech before it went through and gave the boy by default | 7 (B2, Ripple, K3, K3c, the first K6 rehearsal, two tests) |
+| Never saw the menu: a press went through it, the harness's own at start-up or one of the agent's meant for the speech before it, and gave the boy by default | 9 (B1, B2, Ripple, K2, K3's first start, K3c, the first K6 rehearsal, two tests). Corrected on 8 December from 7: B1 and K2 had been left out |
 
 **Models.** All 14 choosers were Claude Sonnet 5.5 except K5F, which is Claude Fable 5.2.
 

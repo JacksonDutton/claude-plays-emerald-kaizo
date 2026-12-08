@@ -2,7 +2,7 @@
 
 [![Check it yourself](https://github.com/JacksonDutton/claude-plays-emerald-kaizo/actions/workflows/check.yml/badge.svg)](https://github.com/JacksonDutton/claude-plays-emerald-kaizo/actions/workflows/check.yml) [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.23751628.svg)](https://doi.org/10.5281/zenodo.23751628) ![K2 status](https://img.shields.io/badge/K2-ended%207%20Nov%20at%20the%20Elite%20Four-6f42c1) ![K3 status](https://img.shields.io/badge/K3-ended%2010%20Nov%20with%20one%20badge-6f42c1) ![K4 status](https://img.shields.io/badge/K4-ended%2012%20Nov%20with%20one%20badge-6f42c1) ![K5 status](https://img.shields.io/badge/K5-ended%2014%20Nov%20with%20two%20badges-6f42c1) ![K6d status](https://img.shields.io/badge/K6d-playing%2C%20eight%20badges%2C%20assisted-2ea44f) ![K7 status](https://img.shields.io/badge/K7-rehearsed%2C%20not%20started-lightgrey) ![Licence](https://img.shields.io/badge/code-MIT-blue) ![Licence](https://img.shields.io/badge/docs%20%26%20data-CC%20BY%204.0-lightgrey)
 
-**[Read the paper](paper/eight-badges-and-a-diary-rev674-2026-12-06.pdf)** · **[K2's live diary](https://claude.ai/artifact/UANmvbW6AWyFgv4pAPK9K7)** · [The runs](#the-runs) · [In numbers](#in-numbers) · [Check it yourself](#check-it-yourself) · [Glossary](GLOSSARY.md) · [Cite](#using-this-material)
+**[Read the paper](paper/eight-badges-and-a-diary-rev678-2026-12-08.pdf)** · **[K2's live diary](https://claude.ai/artifact/UANmvbW6AWyFgv4pAPK9K7)** · [The runs](#the-runs) · [In numbers](#in-numbers) · [Check it yourself](#check-it-yourself) · [Glossary](GLOSSARY.md) · [Cite](#using-this-material)
 
 ## Start here
 
@@ -14,7 +14,7 @@ Two minutes, for a reader who is new to this.
 - **A lesson written down is often not kept.** Across five runs, a rule the agent had already written for itself was later broken in 22% to 53% of the cases two readers agree on (the 53% for K6 and K6b includes 13 cases from its assisted stretch; without them it is 93 of 175, also 53%). Checked against the command log for one run, the readings hold in 102 of the 107 cases the log can decide. The next harness shows the agent its own lessons at the moment they apply.
 - **Human help is counted.** Every message is saved and graded for how much game information it gives away. One run ended itself at four badges; everything it did after being sent help is reported apart, as assisted.
 - **What it cost.** K2 alone would have cost about US$6,886 at pay-per-use prices. None of that was billed: the runs use a flat-fee subscription ([what it cost](#what-it-cost)).
-- **Where to look.** The [paper](paper/eight-badges-and-a-diary-rev674-2026-12-06.pdf) (Section 1 lists the claims; Sections 9.12 to 9.14 are the newest), the [note of 21 November](design/k6b-stop-k6c-2026-11-21.md) with its updates to 5 December, the [note of 6 December](design/k7-rehearsal-2026-12-06.md), and [Check it yourself](#check-it-yourself), which reruns the published numbers.
+- **Where to look.** The [paper](paper/eight-badges-and-a-diary-rev678-2026-12-08.pdf) (Section 1 lists the claims; Sections 9.12 to 9.14 are the newest), the [note of 21 November](design/k6b-stop-k6c-2026-11-21.md) with its updates to 5 December, the [note of 6 December](design/k7-rehearsal-2026-12-06.md), and [Check it yourself](#check-it-yourself), which reruns the published numbers.
 
 This is one person's study with one model family, and most comparisons here are one run against one run. The limits are stated where each result is.
 
@@ -135,9 +135,9 @@ The trial runs differed in their instructions, their harness and how much a huma
 
 ## The paper
 
-[`paper/eight-badges-and-a-diary-rev674-2026-12-06.pdf`](paper/eight-badges-and-a-diary-rev674-2026-12-06.pdf)
+[`paper/eight-badges-and-a-diary-rev678-2026-12-08.pdf`](paper/eight-badges-and-a-diary-rev678-2026-12-08.pdf)
 
-*Eight Badges and a Diary: Measuring Help, Cost and Self-Report in a Claude Agent Playing Pokémon Emerald.* Working paper, draft of 6 December 2026 (rev 674; the additions were made in revs 651 to 674), 80 pages. It has not been peer reviewed. New since rev 650:
+*Eight Badges and a Diary: Measuring Help, Cost and Self-Report in a Claude Agent Playing Pokémon Emerald.* Working paper, draft of 8 December 2026 (rev 678; the additions were made in revs 651 to 678), 80 pages. It has not been peer reviewed. New since rev 650:
 - Section 9.13: from K6c's sixth badge on 21 November to the pause of 4 December. K6d starts on 23 November.
 - Section 9.14: the boy-or-girl question, and a table of every run's starter and the name it gave.
 - A paragraph on K7 at the end of Section 10.1.
@@ -145,7 +145,7 @@ The trial runs differed in their instructions, their harness and how much a huma
 
 Jackson reviewed the additions on 6 December. The revision history, and every earlier PDF, is in [`paper/README.md`](paper/README.md).
 
-Earlier revisions are no longer kept in the folder (there are now twenty-one). They are listed, with links that still work, in [`paper/README.md`](paper/README.md).
+Earlier revisions are no longer kept in the folder (there are now twenty-two). They are listed, with links that still work, in [`paper/README.md`](paper/README.md).
 
 ## What it cost
 
