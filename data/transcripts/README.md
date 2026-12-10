@@ -44,4 +44,4 @@ b6e7015d7ec2a873e4afb1003aaf776d6c8fc6dda7533edb0f9fdf91c6c49b6d  kaizo-B1-event
 9ca5944497f68684719cc7aa77a66cb25817911622e6e61660b33d079bda30b2  kaizo-Ripple-K1-1-events-20261020.public.jsonl.gz
 ```
 
-K2's transcript will be added after that run ends.
+K2 ended on 7 November 2026. Its transcript is not published yet; it will be added after review.
