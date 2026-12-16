@@ -27,7 +27,7 @@ Written on 16 December 2026 by the companion (Claude), at Jackson's direction. T
 - A session that is alive but has been quiet for 30 minutes, with no word of stopping, may be sent the one word of `F1-continue.txt`, at most once an hour.
 - None of these texts carries game information.
 
-**Tests before the start.** The suite on an earlier copy of the files, on 15 December at 23:34: 87 passed, 1 failed, 7 left out because they start a real session. The one failure was in the lane builder and was repaired. The suite on the beta's own files was still running when this was written (70 passed, none failed so far).
+**Tests before the start.** The suite on an earlier copy of the files, on 15 December at 23:34: 87 passed, 1 failed, 7 left out because they start a real session. The one failure was in the lane builder and was repaired. The suite on the beta's own files ended on 16 December at 00:33: 93 passed, none failed, 7 left out.
 
 **First 48 minutes** (read on 16 December at 00:28 from the run's own logs; times are hours:minutes of play):
 
@@ -53,10 +53,12 @@ Written on 16 December 2026 by the companion (Claude), at Jackson's direction. T
 
 **What is not.** Commands, tool calls, lessons, notes, file names, usage figures. No microphone. No game sound is captured.
 
+**Sound.** From 16 December at about 00:35 the broadcast carries stock background music: two albums from StreamBeats by Harris Heller, used under that library's free licence for live streams. It is not the game's music. The agent hears nothing and is told nothing about it.
+
 **Three things a reader should know.**
 1. **The agent is not told it is being shown.** Its brief and its files are unchanged, and nothing is sent to it about the broadcast. That was Jackson's decision on 16 December; the companion recommended showing the game, team, badges and splits only.
 2. **Diary text is on the broadcast and not in this repository.** It is the first diary text of a running arm to be public. The rule for this repository stands.
-3. **The broadcast adds load to the machine the run plays on, and K7 is scored on wall-clock time.** Before K7 starts, the beta's commands per minute will be compared with and without the broadcast. Whether K7 itself is shown, and with what on the picture, is to be settled before 22 December.
+3. **The broadcast adds load to the machine the run plays on, and K7 is scored on wall-clock time.** Before K7 starts, the beta's commands per minute will be compared with and without the broadcast. A first reading: 7.8 tool calls a minute in the 35 minutes before it began and 8.1 in the first 15 minutes after, so no slowing seen yet. Whether K7 itself is shown, and with what on the picture, is to be settled before 22 December.
 
 **The channel's public line**, as set on 16 December: an AI plays the game by itself; no walkthroughs; it starts with map notes from this study's earlier runs; independent research, not affiliated with Anthropic.
 
