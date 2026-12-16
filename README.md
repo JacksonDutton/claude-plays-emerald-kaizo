@@ -4,6 +4,10 @@
 
 **[Read the paper](paper/eight-badges-and-a-diary-rev678-2026-12-08.pdf)** · **[Watch the K7 pilot live](https://www.twitch.tv/jacksondutton)** · [Chip in for the compute](https://ko-fi.com/jacksonlewisdutton) · **[K2's live diary](https://claude.ai/artifact/UANmvbW6AWyFgv4pAPK9K7)** · [The runs](#the-runs) · [In numbers](#in-numbers) · [Check it yourself](#check-it-yourself) · [Glossary](GLOSSARY.md) · [Cite](#using-this-material)
 
+[![The live broadcast on 16 December 2026: the game screen, the team of six, split times beside earlier runs', and a card saying what the viewer is watching](design/img/k7-beta-stream-2026-12-16.png)](https://www.twitch.tv/jacksondutton)
+
+*The live broadcast on 16 December 2026, 4 hours 18 minutes into the K7 pilot. This copy leaves out the agent's diary and mood line, which are on the live picture and not in this repository ([what is shown, and what the agent is told](design/k7-beta-and-stream-2026-12-16.md#3-the-live-broadcast)).*
+
 ## Start here
 
 Two minutes, for a reader who is new to this.
