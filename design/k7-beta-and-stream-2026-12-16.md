@@ -47,18 +47,20 @@ Written on 16 December 2026 by the companion (Claude), at Jackson's direction. T
 
 ## 3. The live broadcast
 
-**What it is.** Since 16 December at 00:14:44 the K7 beta is shown live at [twitch.tv/jacksondutton](https://www.twitch.tv/jacksondutton), as a trial. It was off for 27 seconds, from 00:25:01 to 00:25:28, for a restart of the broadcast program.
+**What it is.** Since 16 December at 00:14:44 the K7 beta is shown live at [twitch.tv/jacksondutton](https://www.twitch.tv/jacksondutton), as a trial. It has been off twice: for 27 seconds, from 00:25:01 to 00:25:28, for a restart of the broadcast program, and for 53 seconds, from 00:47:07 to 00:48:00, in a drill of the watcher described below.
 
-**What is on the picture.** The game screen (about four frames a second), the run's clock, the team, the eight badges, split times beside earlier runs', the agent's latest mood line, and its latest diary entry, paged a few sentences at a time. A card in the same box says what the viewer is watching and gives this repository's address.
+**What is on the picture.** The game screen (about four frames a second), the run's clock, the team, the eight badges, split times beside earlier runs', the agent's latest mood line, and its latest diary entry, paged a few sentences at a time. Since 16 December at about 00:52 it also shows where the agent is, three counts (whiteouts, catches, trainer fights won and lost), and its last moves in plain words: which button it pressed, which way it walked and how far, that it ran or wrote one of its own scripts (by the script's name), that it wrote in its diary. These are worked out from its commands; none of the words it writes are shown there. A card in the same box says what the viewer is watching and gives this repository's address.
 
-**What is not.** Commands, tool calls, lessons, notes, file names, usage figures. No microphone. No game sound is captured.
+**What is not.** Its reasoning, its commands as typed, lessons, notes, file names other than the names of its own scripts, usage figures. No microphone. No game sound is captured.
 
 **Sound.** From 16 December at about 00:35 the broadcast carries stock background music: two albums from StreamBeats by Harris Heller, used under that library's free licence for live streams. It is not the game's music. The agent hears nothing and is told nothing about it.
 
 **Three things a reader should know.**
 1. **The agent is not told it is being shown.** Its brief and its files are unchanged, and nothing is sent to it about the broadcast. That was Jackson's decision on 16 December; the companion recommended showing the game, team, badges and splits only.
 2. **Diary text is on the broadcast and not in this repository.** It is the first diary text of a running arm to be public. The rule for this repository stands.
-3. **The broadcast adds load to the machine the run plays on, and K7 is scored on wall-clock time.** Before K7 starts, the beta's commands per minute will be compared with and without the broadcast. A first reading: 7.8 tool calls a minute in the 35 minutes before it began and 8.1 in the first 15 minutes after, so no slowing seen yet. Whether K7 itself is shown, and with what on the picture, is to be settled before 22 December.
+3. **The broadcast adds load to the machine the run plays on, and K7 is scored on wall-clock time.** Before K7 starts, the beta's commands per minute will be compared with and without the broadcast. A first reading: 7.8 tool calls a minute in the 35 minutes before it began and 8.1 in the first 15 minutes after, so no slowing seen yet. Jackson ruled on 16 December that K7 itself will be shown the same way: the diary on the picture, the agent not told.
+
+**Keeping it on the air.** By Jackson's ruling of 16 December a watcher on the same machine restarts the broadcast program after a crash or a dropped connection, at most three times an hour, and leaves a deliberate stop alone. It was drilled once (the 53 seconds above). It does not touch the run.
 
 **The channel's public line**, as set on 16 December: an AI plays the game by itself; no walkthroughs; it starts with map notes from this study's earlier runs; independent research, not affiliated with Anthropic.
 
