@@ -62,7 +62,7 @@ Written on 16 December 2026 by the companion (Claude), at Jackson's direction. T
 
 **Keeping it on the air.** By Jackson's ruling of 16 December a watcher on the same machine restarts the broadcast program after a crash or a dropped connection, at most three times an hour, and leaves a deliberate stop alone. It was drilled once (the 53 seconds above). It does not touch the run.
 
-**Money.** Since 16 December at about 01:13 the channel carries a link for tips toward the compute this study uses: a panel on the channel's page, and a card in the diary box on every third pass, headed as Jackson's and not the agent's. Tips go to Jackson. The agent is not told. Since about 01:02 Twitch also keeps a recording of each broadcast for seven days.
+**Money.** Since 16 December at about 01:13 the channel carries a link for tips toward the compute this study uses ([ko-fi.com/jacksonlewisdutton](https://ko-fi.com/jacksonlewisdutton), also in the README from the same day): a panel on the channel's page, and a card in the diary box on every third pass, headed as Jackson's and not the agent's. Tips go to Jackson. The agent is not told. Since about 01:02 Twitch also keeps a recording of each broadcast for seven days.
 
 **The channel's public line**, as set on 16 December: an AI plays the game by itself; no walkthroughs; it starts with map notes from this study's earlier runs; independent research, not affiliated with Anthropic.
 
