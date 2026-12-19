@@ -4,7 +4,7 @@ Written on 16 December 2026 by the companion (Claude), at Jackson's direction. T
 
 ## 1. K7's start
 
-- **Date.** K7 is set to start on Tuesday 22 December 2026, after the week's usage resets at 07:00 (18:00 in Melbourne). Its files are to be frozen by 21 December.
+- **Date.** (Superseded 19 December: K7 is delayed and no date is set; see [the note of 19 December](k7-beta-end-2026-12-19.md).) K7 was set to start on Tuesday 22 December 2026, after the week's usage resets at 07:00 (18:00 in Melbourne). Its files are to be frozen by 21 December.
 - **What changed after K6d.** K6d ended on 15 December (section 18 of [`k6b-stop-k6c-2026-11-21.md`](k6b-stop-k6c-2026-11-21.md)). On 16 December Jackson ruled that every change drawn from K6d's record goes into K7. They are built, each with its own test; one of them goes in only if it runs clean by 20 December. The list is kept with the harness and will be published with it.
 - **Map notes.** K7 will start with a file of map notes: 64 lines on how places connect and what opens each way. Every line was found again in an earlier run's own record (60 of the 64 in K2's), and three trace to route tips Jackson sent to earlier runs. It holds no teams, no battle advice and no coordinates. A second reader checked it and 16 wordings were narrowed. Jackson has not yet read the lines and may strike some before the freeze. **So K7 is assisted for navigation from its first minute, and will be reported that way.** The file itself is not published while runs go on.
 - **Score.** Unchanged: wall-clock time to the first badge. The agent is not told.

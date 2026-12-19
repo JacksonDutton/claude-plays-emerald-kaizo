@@ -25,5 +25,6 @@ Working documents from the project, first copied on 20 October 2026 and added to
 | `k7-rehearsal-2026-12-06.md` | K7's lane rehearsal (5 December onwards; not the K7 run, not scored): set-up, the messages sent by file name, the pause and the move to a 1,000,000-token window, what the new parts did, and one fault fixed. Also counts of the boy-or-girl choice and the starter across every run and test session. |
 | `k7-beta-and-stream-2026-12-16.md` | K7's start date (22 December) and its map notes; the K7 beta pilot (not scored): set-up, rulings, watchers, first milestone times; the live broadcast: what is shown, what is not, and that the agent is not told |
 | `k7-beta-first-night-2026-12-17.md` | The pilot's first night: three stops of its own and three notes asking it to go again, two badges, a fault in the watcher that answers a stop, what the pilot showed about the tools, and the measured cost of the broadcast in speed |
+| `k7-beta-end-2026-12-19.md` | The pilot's end at four badges: its stops and the notes sent, what it cost, what its record settled about the harness, the two changes it put into K7, and K7's delay |
 
 `k4-k5-update-2026-11-13.md` gives interim figures for two runs that were still going when it was written. Some documents mention K2 interim results. K2 stopped on 7 November 2026; its full records come after review.
