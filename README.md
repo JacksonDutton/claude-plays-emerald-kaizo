@@ -1,6 +1,6 @@
 # Claude plays Pokémon Emerald (and Emerald Kaizo)
 
-[![Check it yourself](https://github.com/JacksonDutton/claude-plays-emerald-kaizo/actions/workflows/check.yml/badge.svg)](https://github.com/JacksonDutton/claude-plays-emerald-kaizo/actions/workflows/check.yml) [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.23751628.svg)](https://doi.org/10.5281/zenodo.23751628) ![K2 status](https://img.shields.io/badge/K2-ended%207%20Nov%20at%20the%20Elite%20Four-6f42c1) ![K3 status](https://img.shields.io/badge/K3-ended%2010%20Nov%20with%20one%20badge-6f42c1) ![K4 status](https://img.shields.io/badge/K4-ended%2012%20Nov%20with%20one%20badge-6f42c1) ![K5 status](https://img.shields.io/badge/K5-ended%2014%20Nov%20with%20two%20badges-6f42c1) ![K6d status](https://img.shields.io/badge/K6d-ended%2015%20Dec%20in%20the%20Hall%20of%20Fame%2C%20assisted-6f42c1) ![K7 status](https://img.shields.io/badge/K7-starts%2022%20Dec%3B%20pilot%20playing-lightgrey) ![Licence](https://img.shields.io/badge/code-MIT-blue) ![Licence](https://img.shields.io/badge/docs%20%26%20data-CC%20BY%204.0-lightgrey)
+[![Check it yourself](https://github.com/JacksonDutton/claude-plays-emerald-kaizo/actions/workflows/check.yml/badge.svg)](https://github.com/JacksonDutton/claude-plays-emerald-kaizo/actions/workflows/check.yml) [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.23751628.svg)](https://doi.org/10.5281/zenodo.23751628) ![K2 status](https://img.shields.io/badge/K2-ended%207%20Nov%20at%20the%20Elite%20Four-6f42c1) ![K3 status](https://img.shields.io/badge/K3-ended%2010%20Nov%20with%20one%20badge-6f42c1) ![K4 status](https://img.shields.io/badge/K4-ended%2012%20Nov%20with%20one%20badge-6f42c1) ![K5 status](https://img.shields.io/badge/K5-ended%2014%20Nov%20with%20two%20badges-6f42c1) ![K6d status](https://img.shields.io/badge/K6d-ended%2015%20Dec%20in%20the%20Hall%20of%20Fame%2C%20assisted-6f42c1) ![K7 status](https://img.shields.io/badge/K7-delayed%3B%20no%20date%20set-lightgrey) ![Sonnet 5.6 pilot status](https://img.shields.io/badge/Sonnet%205.6%20pilot-playing%20since%2022%20Dec-2ea44f) ![Licence](https://img.shields.io/badge/code-MIT-blue) ![Licence](https://img.shields.io/badge/docs%20%26%20data-CC%20BY%204.0-lightgrey)
 
 **[Read the paper](paper/eight-badges-and-a-diary-rev678-2026-12-08.pdf)** · **[Watch the Sonnet 5.6 pilot live](https://www.twitch.tv/jacksondutton)** · [Chip in for the compute](https://ko-fi.com/jacksonlewisdutton) · **[K2's live diary](https://claude.ai/artifact/UANmvbW6AWyFgv4pAPK9K7)** · [The runs](#the-runs) · [In numbers](#in-numbers) · [Check it yourself](#check-it-yourself) · [Glossary](GLOSSARY.md) · [Cite](#using-this-material)
 
@@ -38,7 +38,7 @@ I count my own help as well. Every message I send is saved word for word and gra
 
 I'm an independent researcher: no lab, no institution, no funding. Claude works on this with me as a co-researcher, and the section below says who did what.
 
-Where each run stands on 16 December 2026 (K6d's line is read from its fight log and save card on 15 December; K7's line was brought up to 19 December):
+Where each run stands on 16 December 2026 (K6d's line is read from its fight log and save card on 15 December; K7's line was brought up to 19 December; the Sonnet 5.6 pilot's line was added on 22 December):
 
 | Run | State | Since |
 |---|---|---|
