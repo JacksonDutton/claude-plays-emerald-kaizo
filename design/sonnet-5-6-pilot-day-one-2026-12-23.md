@@ -44,7 +44,7 @@ The words of the 08:19 message are not published here. It was the PI's own decis
 
 The usage watcher was started about two minutes after the account's weekly usage reset. The usage log's newest line had been written two minutes before the reset and still read 100%, so the watcher sent the pause note 17 seconds after the start text. The agent paused at the title screen for 7 minutes 10 seconds until the watcher read a fresh line and sent the continue note. The mistake was the companion's: the launch script's usage check had refused, and the watcher was started anyway.
 
-The repair is in the study's working copy of K7's harness. It is not in the running pilot (which cannot meet this case again mid-run) and not yet in this repository's `harness/` folder, which is published at each launch: the watcher no longer acts on a reading that names a weekly reset already past, or on a stale one. Its test replays the mistake: the old watcher pauses, the repaired one does not (6 of 6 checks pass on the repair, 2 of 6 on the old copy).
+The repair is in the study's working copy of K7's harness. It is not in the running pilot (which cannot meet this case again mid-run) and not yet in this repository: the watcher no longer acts on a reading that names a weekly reset already past, or on a stale one. Its test replays the mistake: the old watcher pauses, the repaired one does not (6 of 6 checks pass on the repair, 2 of 6 on the old copy).
 
 ## Two harness changes made while it played
 
