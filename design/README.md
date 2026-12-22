@@ -1,6 +1,6 @@
 # Design documents
 
-Working documents from the project, first copied on 20 October 2026 and added to since; the newest document is `sonnet-5-6-pilot-day-one-2026-12-23.md` (`kaizo-milestone-times.md` and `transcript-analyses-2026-10-20.md` are still the 20 October copies). They were written for the study team (the supervisor and the companion Claude session), so they use its shorthand: arms B1, B2, Ripple (also K1.1) and K2; "the companion" is the Claude session that monitors runs, logs interventions and keeps the record (Claude Opus up to 9 November 2026, Claude Fable 5.2 from 10 November). Session identifiers are redacted. Times are UTC unless marked AEDT (UTC+11).
+Working documents from the project, first copied on 20 October 2026 and added to since; the newest document is `sonnet-5-6-pilot-two-badges-2026-12-23.md` (`kaizo-milestone-times.md` and `transcript-analyses-2026-10-20.md` are still the 20 October copies). They were written for the study team (the supervisor and the companion Claude session), so they use its shorthand: arms B1, B2, Ripple (also K1.1) and K2; "the companion" is the Claude session that monitors runs, logs interventions and keeps the record (Claude Opus up to 9 November 2026, Claude Fable 5.2 from 10 November). Session identifiers are redacted. Times are UTC unless marked AEDT (UTC+11).
 
 | File | What it is |
 |---|---|
@@ -27,5 +27,6 @@ Working documents from the project, first copied on 20 October 2026 and added to
 | `k7-beta-first-night-2026-12-17.md` | The pilot's first night: three stops of its own and three notes asking it to go again, two badges, a fault in the watcher that answers a stop, what the pilot showed about the tools, and the measured cost of the broadcast in speed |
 | `k7-beta-end-2026-12-19.md` | The pilot's end at four badges: its stops and the notes sent, what it cost, what its record settled about the harness, the two changes it put into K7, and K7's delay |
 | `sonnet-5-6-pilot-day-one-2026-12-23.md` | The Sonnet 5.6 pilot's first six hours: where it stood, the seven messages that reached the agent (assisted from the fourth), a launch mistake and its repair, two harness changes made while it played, and what happened at its two compactions |
+| `sonnet-5-6-pilot-two-badges-2026-12-23.md` | The pilot at 16 hours: two badges and their times beside two earlier runs, the eighth message to the agent, five compactions, the agent's calls of its own odds, what it did between losses compared with the Sonnet 5.5 pilot, and the four choices this led to for K7 |
 
 `k4-k5-update-2026-11-13.md` gives interim figures for two runs that were still going when it was written. Some documents mention K2 interim results. K2 stopped on 7 November 2026; its full records come after review.
