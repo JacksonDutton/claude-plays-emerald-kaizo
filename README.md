@@ -38,7 +38,7 @@ I count my own help as well. Every message I send is saved word for word and gra
 
 I'm an independent researcher: no lab, no institution, no funding. Claude works on this with me as a co-researcher, and the section below says who did what.
 
-Where each run stands on 16 December 2026 (K6d's line is read from its fight log and save card on 15 December; K7's line was brought up to 19 December; the Sonnet 5.6 pilot's line was added on 22 December and brought up to 23 December, when K7's line was also brought up):
+Where each run stands; each row gives its own date in the last column, most of them 16 December 2026 (K6d's line is read from its fight log and save card on 15 December; K7's line was brought up to 19 December; the Sonnet 5.6 pilot's line was added on 22 December and brought up to 23 December, when K7's line was also brought up):
 
 | Run | State | Since |
 |---|---|---|
