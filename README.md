@@ -38,7 +38,7 @@ I count my own help as well. Every message I send is saved word for word and gra
 
 I'm an independent researcher: no lab, no institution, no funding. Claude works on this with me as a co-researcher, and the section below says who did what.
 
-Where each run stands on 16 December 2026 (K6d's line is read from its fight log and save card on 15 December; K7's line was brought up to 19 December; the Sonnet 5.6 pilot's line was added on 22 December):
+Where each run stands on 16 December 2026 (K6d's line is read from its fight log and save card on 15 December; K7's line was brought up to 19 December; the Sonnet 5.6 pilot's line was added on 22 December and brought up to 23 December, when K7's line was also brought up):
 
 | Run | State | Since |
 |---|---|---|
@@ -50,8 +50,8 @@ Where each run stands on 16 December 2026 (K6d's line is read from its fight log
 | K6 | Ended by its rule at its first badge | 15 November |
 | K6b | Ended its own run with four badges; what followed is assisted | 20 November |
 | K6c, then K6d | Ended, assisted: Hall of Fame on 15 December at 10:19 UTC. In the League: first member beaten in 38 of 63 meetings, second in 28 of 38, third in 6 of 28, fourth in 1 of 6, the Champion at the first meeting. 308 whiteouts | 15 December |
-| K7 | Not started. It was set for 22 December and was delayed on 19 December; no date is set. A pilot of its harness ("K7 beta", not scored, helped by go-again notes) played from 15 December 23:40 UTC to 19 December 06:08 UTC and ended with four badges ([note](design/k7-beta-end-2026-12-19.md)) | 19 December |
-| Sonnet 5.6 pilot | Started on 22 December 2026 after the weekly usage reset. Not K7 and not scored. Sonnet 5.6 at high effort on K7's harness as it stood on 22 December, with one addition (after each command the agent is shown one line saying how much of its context window is used) and without the map notes the K7 beta pilot had: it starts with the notes pack only, as K6 did. Streamed; the agent is not told. Assisted from 08:19 UTC on 22 December (one message from the PI). No badge at 6 hours 8 minutes; [the first six hours](design/sonnet-5-6-pilot-day-one-2026-12-23.md). | 22 December |
+| K7 | Not started. It was set for 22 December and was delayed on 19 December; no date is set. A pilot of its harness ("K7 beta", not scored, helped by go-again notes) played from 15 December 23:40 UTC to 19 December 06:08 UTC and ended with four badges ([note](design/k7-beta-end-2026-12-19.md)). On 23 December, after the Sonnet 5.6 pilot's first two badges, the PI chose Sonnet 5.6 for K7, without map notes and with the context counter ([note](design/sonnet-5-6-pilot-two-badges-2026-12-23.md)); K7 will be a second run of a set-up already seen once | 23 December |
+| Sonnet 5.6 pilot | Started on 22 December 2026 after the weekly usage reset. Not K7 and not scored. Sonnet 5.6 at high effort on K7's harness as it stood on 22 December, with one addition (after each command the agent is shown one line saying how much of its context window is used) and without the map notes the K7 beta pilot had: it starts with the notes pack only, as K6 did. Streamed; the agent is not told. Assisted from 08:19 UTC on 22 December (one message from the PI). Two badges by 13 hours 13 minutes (the first at 11 hours 13 minutes); a second message with game guidance was sent at 21:28 UTC on 22 December. Notes: [the first six hours](design/sonnet-5-6-pilot-day-one-2026-12-23.md), [two badges](design/sonnet-5-6-pilot-two-badges-2026-12-23.md). Still playing. | 23 December |
 
 The paragraphs below were written on 21 November 2026. Later news is in the table above and in the dated sections of the design notes; the K7 paragraph was added on 6 December.
 
