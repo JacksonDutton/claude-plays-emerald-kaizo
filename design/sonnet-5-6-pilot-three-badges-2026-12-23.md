@@ -29,7 +29,7 @@ Eleven messages have reached the agent. The first eight are in the earlier notes
 
 So three messages with game guidance in 20 hours (22 December 08:19, 21:28 and 23:40), each the PI's decision for an unscored run. Their words are not published here.
 
-**Added later on 23 December (05:40 UTC).** A twelfth message was sent at 03:39:11 on 23 December on the PI's word, 20 h 37 m after the start: three short tips in one note, so it carries game guidance. That makes four messages with game guidance in all (22 December 08:19, 21:28 and 23:40; 23 December 03:39). Its words are not published here.
+**Correction added later on 23 December (05:40 UTC); it supersedes the totals in this section above.** A twelfth message was sent at 03:39:11 on 23 December on the PI's word, 20 h 37 m after the start: three short tips in one note, so it carries game guidance. That makes four messages with game guidance in all (22 December 08:19, 21:28 and 23:40; 23 December 03:39), and twelve messages in all. Its words are not published here.
 
 ## Two changes to the brief while it played
 
@@ -62,7 +62,7 @@ K7's files now carry both brief changes above. The full check suite on those fil
 Added 23 December, 05:40 UTC. Counts and times only.
 
 - **The diary rule.** For the last 30 ordinary entries before the rule and the 17 after it (to 05:09 UTC), each entry's opening was coded for whether it picks up from where the entry before ended. A coder that was given the pairs shuffled, without times and without being told of any rule, found an explicit pick-up in 16 of 30 before and 14 of 17 after, and no link at all in 5 of 30 before and 0 of 17 after. The companion, who knew the times, found 19 of 30 and 16 of 17, and 6 and 0. The two agreed on 37 of 47. Entries also grew from a mean of 106 words to 152, so word counts are split at the rule. Seventeen entries, one run, and the game itself changed over those hours.
-- **Its own map.** The map notes the Sonnet 5.5 pilot was given have 64 lines; 21 of them cover ground this pilot had reached by 05:18 UTC. Its own records held 17 of those in full and 3 in part; the remaining one is the two lines it was sent.
+- **Its own map.** The map notes the Sonnet 5.5 pilot was given have 64 lines; 21 of them cover ground this pilot had reached by 05:18 UTC. Its own records held 17 of those in full and 3 in part. The remaining one is the second of the two lines it was sent; the first of those two it already had in its own records and is counted among the 17.
 - **After the first badge** (to 05:31 UTC) it won 50 trainer fights and lost 4; each of the four trainers that beat it was beaten on the second try.
 - **An independent check.** A separate agent that had not seen the analysis recomputed about 48 figures in the companion's draft write-up from the records: 38 matched and 6 needed correcting, among them a comparison that left one earlier run's longest unfinished losing streak out of its median. They were corrected before the text was used.
 - **K7's files** were read through by another agent as the K7 player would read them: nothing that blocks a launch, nine things to fix (fixed the same day or listed), eight cosmetic.
