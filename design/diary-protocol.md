@@ -44,3 +44,11 @@ Dates marked ~ are approximate; check the diary header and handoff.md before cit
 
 - Same trigger list from boot; no asked entries in the first N hours (to be decided) so auto and asked can be compared.
 - Consider an audit-free window to test whether fact audits, not asking, drive the logbook drift.
+
+## Sonnet 5.6 pilot (22 to 23 December 2026)
+
+Added 23 December 2026. This log was not kept in this file for the runs between K2 and this pilot; what each of those runs was told about its diary is in that run's own design note.
+
+| When (UTC) | Who | What | First entry after |
+|---|---|---|---|
+| 2026-12-22 23:33:41 | companion (the PI's order) | Read-back rule added to the brief and its diary-voice file, and a one-line note sent: before writing an entry, read the last three entries that are not stuck reviews or odds lines and pick up where the last of them left off. Not enforced by a tool. Also in K7's files. | entry 77, 23:36 |
