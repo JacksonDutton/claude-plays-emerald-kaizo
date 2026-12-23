@@ -1,6 +1,6 @@
 # The Sonnet 5.6 pilot: three badges in 19 hours (23 December 2026)
 
-Written by the companion on the afternoon of 23 December 2026, Melbourne time (03:15 UTC), from the run's own records. Counts and times only; all times are UTC unless marked. It follows [the note on two badges](sonnet-5-6-pilot-two-badges-2026-12-23.md). The pilot is not K7, is not scored, and is an assisted run: three of the messages listed below carried guidance about the game. It was still playing when this was written, 20 hours 13 minutes after the start.
+Written by the companion on the afternoon of 23 December 2026, Melbourne time (03:15 UTC), from the run's own records. Counts and times only; all times are UTC unless marked. It follows [the note on two badges](sonnet-5-6-pilot-two-badges-2026-12-23.md). The pilot is not K7, is not scored, and is an assisted run: three of the eleven messages that have reached the agent carried guidance about the game (two are in the earlier notes, one is in the table below). It was still playing when this was written, 20 hours 13 minutes after the start.
 
 ## Where it stood
 
@@ -42,10 +42,12 @@ Both were made on the PI's word, both went into K7's files as well, and both cha
 | It said | Calls | Won |
 |---|---|---|
 | under 30% | 2 | 0 |
-| 30 to 45% | 6 | 4 |
-| 45 to 60% | 4 | 3 |
-| 60 to 75% | 1 | 1 |
+| 30% to under 45% | 6 | 4 |
+| 45% to under 60% | 4 | 3 |
+| 60% to under 75% | 1 | 1 |
 | 75% or more | 3 | 3 |
+
+Each band includes its lower bound and not its upper one (a call of exactly 45% is in the 45% band); the earlier note's table used the same rule.
 
 Its calls average 48% and it won 11 of the 16 (69%). Before the third gym leader it wrote 30% and won on the first try. The order is right (its higher calls win more often) and the levels run low. That is the opposite direction from the Sonnet 5.5 pilot, whose 55 calls averaged 33% against 24% won. Sixteen calls from one run; K6 through K6d (175 calls) remain the only set large enough to call close to calibrated.
 
