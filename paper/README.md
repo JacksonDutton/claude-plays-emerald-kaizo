@@ -1,6 +1,6 @@
 # The paper
 
-**Current:** [`eight-badges-and-a-diary-rev678-2026-12-08.pdf`](eight-badges-and-a-diary-rev678-2026-12-08.pdf): *Eight Badges and a Diary: Measuring Help, Cost and Self-Report in a Claude Agent Playing Pokémon Emerald.* Working paper, draft of 8 December 2026 (rev 678), 80 pages. It has not been peer reviewed. It adds four things to rev 650: Section 9.13 (from K6c's sixth badge on 21 November to the pause of 4 December, with K6d from 23 November), Section 9.14 (the boy-or-girl question across runs, with a table of every run's starter and the name it gave, and a note on K3's voided first start), a paragraph on K7 at the end of Section 10.1, and the 6 December update note with its entry in Appendix D. The additions were drafted by the companion and reviewed by Jackson on 6 December.
+**Current:** [`assisted-to-the-hall-of-fame-draft2-2026-12-24.pdf`](assisted-to-the-hall-of-fame-draft2-2026-12-24.pdf): *Assisted to the Hall of Fame: Fifteen Runs of Claude in Emerald Kaizo.* Jackson Dutton and Claude. Working paper, second draft of 24 December 2026, 23 pages. It has not been peer reviewed. It is a rewrite of the first draft (*Eight Badges and a Diary*), restructured to one section per run, with every claim of the first draft checked again against the records (of about 720 claims, 70 corrected and 35 not at first traced; those are corrected or cut). Jackson read it on 24 December before it was published.
 
 Only the current revision is kept in this folder. Until 25 November 2026 every earlier PDF sat beside it; they were removed that day to make the folder readable. Nothing is lost: each one is still in the repository's history, and the links below go to the last commit that held them, so they will keep working. A link of the old form (`.../blob/main/paper/...rev640...pdf`) no longer resolves; use the table.
 
@@ -8,6 +8,7 @@ Only the current revision is kept in this folder. Until 25 November 2026 every e
 
 | Rev | Date | Pages | What it was | File |
 |---|---|---|---|---|
+| 678 | 8 December 2026 | 80 | The last revision of the first draft, *Eight Badges and a Diary*, before the rewrite | [PDF](https://github.com/JacksonDutton/claude-plays-emerald-kaizo/blob/95595e26fe384c89438feedea0346b9203804545/paper/eight-badges-and-a-diary-rev678-2026-12-08.pdf) |
 | 674 | 6 December 2026 | 80 | Before the menu count was corrected from seven to nine and the resume was added | [PDF](https://github.com/JacksonDutton/claude-plays-emerald-kaizo/blob/7b76707423c2f024e7d363a12e460ed53cab2bf7/paper/eight-badges-and-a-diary-rev674-2026-12-06.pdf) |
 | 667 | 6 December 2026 | 79 | Before the starter-and-name table in Section 9.14 | [PDF](https://github.com/JacksonDutton/claude-plays-emerald-kaizo/blob/3571f5c03813c65d29b1aab2ade24bd716560fdc/paper/eight-badges-and-a-diary-rev667-2026-12-06.pdf) |
 | 650 | 21 November 2026 | 76 | Before K6d's section, the boy-or-girl section and the K7 paragraph | [PDF](https://github.com/JacksonDutton/claude-plays-emerald-kaizo/blob/91df6ba1fb20d6263894d78811b01b9a16b3e234/paper/eight-badges-and-a-diary-rev650-2026-11-21.pdf) |
@@ -34,6 +35,8 @@ Only the current revision is kept in this folder. Until 25 November 2026 every e
 Rev 476 is also the archived release on Zenodo (DOI 10.5281/zenodo.23751629).
 
 ## What changed, draft by draft
+
+The second draft (24 December 2026) replaces the first as a whole; the paragraphs below describe the first draft's revisions.
 
 Since the 21 November draft (rev 650), in the 6 and 8 December drafts (rev 678): Section 9.13, from K6c's sixth badge to the pause of 4 December, with K6d from 23 November. It covers the harness change under the paused agent that renamed the run, the changed stop rule and the six stops answered under it, the seventh and eighth badges and the walls between them, the notes, the outside edits to the game and the hours. Section 9.14 counts the boy-or-girl choice across runs and test sessions, with the brief's line as a confound, and tabulates every run's starter and the name it gave. A paragraph at the end of Section 10.1 sets out what was decided for K7. Each new part is marked with its date and with Jackson's review.
 
