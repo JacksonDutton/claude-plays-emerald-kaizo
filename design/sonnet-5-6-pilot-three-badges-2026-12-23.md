@@ -70,3 +70,5 @@ Added 23 December, 05:40 UTC. Counts and times only.
 ## What is not here
 
 No diary, notes or transcript text, and no game guidance.
+
+**Correction added on 24 December.** The Sonnet 5.5 pilot's third badge was 43 h 46 m after its start by the session file (19:26:00 on 17 December), not 43 h 50 m (the monitor's alert time). Message totals to 24 December are in [the note on five badges](sonnet-5-6-pilot-five-badges-2026-12-24.md).
