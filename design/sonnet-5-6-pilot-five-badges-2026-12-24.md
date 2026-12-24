@@ -46,18 +46,19 @@ Anything counted from the tools' output or the diary splits at these times.
 
 | When | What |
 |---|---|
+| 22 December 09:31:22 and 09:37:40 | Two tool changes (what the look grid marks, and what a walk stopped at a ledge reports); see the note on the first six hours |
 | 22 December 23:33:41 | The brief asks it to read its last three ordinary diary entries before writing |
 | 23 December 01:19:56 | The brief says when and how to report a broken tool |
-| 23 December 08:56:57 | Five tool changes switched into the running tools |
+| 23 December 08:56:57 | Five more tool changes switched into the running tools |
 | 23 December 22:34:37 and 22:44:33 | A second set of tool changes, switched in as two files ten minutes apart |
 | 23 December about 23:33:50 | A fix to the check on the agent's own lessons, which had never been enforced; the fault was found from the agent's first tool report (23 December 09:54) |
 
-Each change was tested on a spare copy of the harness before it was switched in, and each was announced to the agent in one note.
+That is five rounds of tool changes and two changes to the brief. Each change was tested on a spare copy of the harness before it was switched in, and each was announced to the agent in one note.
 
 ## Corrections to earlier notes
 
 - The note on three badges gave the Sonnet 5.5 pilot's third badge as 43 h 50 m after its start, from the monitor's alert. By the session file the badge was at 19:26:00 on 17 December, which is 43 h 46 m.
-- Earlier notes and the front page counted eleven or twelve messages. Counts made from the sender's log alone missed a message the PI typed himself and the automatic check-ins. The table above is counted from the session file and the sender's log together.
+- Earlier notes counted eleven or twelve messages. Counts made from the sender's log alone missed a message the PI typed himself and the automatic check-ins. The table above is counted from the session file and the sender's log together.
 
 ## What this is not
 
